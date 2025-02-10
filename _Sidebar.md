@@ -1,1 +1,1 @@
-[Photos/Gifs](https://github.com/efrankel3141/Graph-Wiki/wiki/Photos-&-Gifs)
+## [Photos/Gifs](https://github.com/efrankel3141/Graph-Wiki/wiki/Photos-&-Gifs)
