@@ -1,4 +1,4 @@
-## $M_n^k$, depicted for $n=6, k=2$
+## $M_n^k$, depicted for various values of $n$ and $k$
 
 | $k$ values | $n=2$ | $n=3$ | $n=4$ | $n=5$ | $n=6$ | 
 | --- | --- | --- | --- | --- | --- |
